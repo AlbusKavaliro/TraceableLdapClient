@@ -49,15 +49,15 @@
       },
       "TUnit": {
         "type": "Direct",
-        "requested": "[1.92.1, )",
-        "resolved": "1.92.1",
-        "contentHash": "EV6Cuf3GfzZrqO9gfDGD7o1g6zjUG/XG9+tzI/xcReATYLZXGRR83d6Ur9sXbqUU5Vvm0isoBwh5PHbd76ZI6Q==",
+        "requested": "[1.93.0, )",
+        "resolved": "1.93.0",
+        "contentHash": "g+XOBIXkMTqpq/1fwQACVv5024J4zsMEEUq0eVbQ6TCpoES9D5+kS5MBumOk23s9OHyD34yHb3gWq+x+cY+eRQ==",
         "dependencies": {
           "Microsoft.Testing.Extensions.CodeCoverage": "18.12.0",
           "Microsoft.Testing.Extensions.Telemetry": "2.5.3",
           "Microsoft.Testing.Extensions.TrxReport": "2.5.3",
-          "TUnit.Assertions": "1.92.1",
-          "TUnit.Engine": "1.92.1"
+          "TUnit.Assertions": "1.93.0",
+          "TUnit.Engine": "1.93.0"
         }
       },
       "BouncyCastle.Cryptography": {
@@ -205,23 +205,23 @@
       },
       "TUnit.Assertions": {
         "type": "Transitive",
-        "resolved": "1.92.1",
-        "contentHash": "0RT9HACmlAzmfF0HuY7btVwnB4fYHR70+SgO/avt5Fkw1fUi5dpu/LSQNrCTveOZ0l7Jc1w0gX0GqaZ3dx0xRg=="
+        "resolved": "1.93.0",
+        "contentHash": "xhVonUXKIZnsbqhNvb0qAQncHyJ4R1T6a5O24AqViP63V7Jw0xfWyWQAd0lGY4RlGqjjjMBak0262oqmwIIOvQ=="
       },
       "TUnit.Core": {
         "type": "Transitive",
-        "resolved": "1.92.1",
-        "contentHash": "KeglDWQ2nhkEgf3mmdKOlJw/nzsN+RPJgy2twphV+u45PPHhlC0kBUiri50bFBIUuMfDfPN/UQJx9YlwfJ3ClQ=="
+        "resolved": "1.93.0",
+        "contentHash": "BDVpDaHSSdR9TDGkmjitkdxlBrhue/ycAbfB0mTDhZ0jIWPtoh10JG308A8J3LDenY2voAASPre/q50/Oq4W/w=="
       },
       "TUnit.Engine": {
         "type": "Transitive",
-        "resolved": "1.92.1",
-        "contentHash": "jGwC3ND4O7BSg53XkAYxOrC09THiJGzRAV7N6Dr3zrbfU/5EpqPPEfiGY4AkV4jK7VY6ESABWISvzKWpr8bkig==",
+        "resolved": "1.93.0",
+        "contentHash": "u3AQT4iuoTBW4Cv6ajzEdKz4ijwTDkD59xz/D8pb6o7JGXeZ0Xztx7l9vT/X2yF+nFYvPX2sDH3lo6lFjbIeRw==",
         "dependencies": {
           "Microsoft.Testing.Extensions.TrxReport.Abstractions": "2.5.3",
           "Microsoft.Testing.Platform": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3",
-          "TUnit.Core": "1.92.1"
+          "TUnit.Core": "1.93.0"
         }
       },
       "albuskavaliro.traceableldapclient": {
@@ -284,15 +284,15 @@
       },
       "TUnit": {
         "type": "Direct",
-        "requested": "[1.92.1, )",
-        "resolved": "1.92.1",
-        "contentHash": "EV6Cuf3GfzZrqO9gfDGD7o1g6zjUG/XG9+tzI/xcReATYLZXGRR83d6Ur9sXbqUU5Vvm0isoBwh5PHbd76ZI6Q==",
+        "requested": "[1.93.0, )",
+        "resolved": "1.93.0",
+        "contentHash": "g+XOBIXkMTqpq/1fwQACVv5024J4zsMEEUq0eVbQ6TCpoES9D5+kS5MBumOk23s9OHyD34yHb3gWq+x+cY+eRQ==",
         "dependencies": {
           "Microsoft.Testing.Extensions.CodeCoverage": "18.12.0",
           "Microsoft.Testing.Extensions.Telemetry": "2.5.3",
           "Microsoft.Testing.Extensions.TrxReport": "2.5.3",
-          "TUnit.Assertions": "1.92.1",
-          "TUnit.Engine": "1.92.1"
+          "TUnit.Assertions": "1.93.0",
+          "TUnit.Engine": "1.93.0"
         }
       },
       "BouncyCastle.Cryptography": {
@@ -422,23 +422,23 @@
       },
       "TUnit.Assertions": {
         "type": "Transitive",
-        "resolved": "1.92.1",
-        "contentHash": "0RT9HACmlAzmfF0HuY7btVwnB4fYHR70+SgO/avt5Fkw1fUi5dpu/LSQNrCTveOZ0l7Jc1w0gX0GqaZ3dx0xRg=="
+        "resolved": "1.93.0",
+        "contentHash": "xhVonUXKIZnsbqhNvb0qAQncHyJ4R1T6a5O24AqViP63V7Jw0xfWyWQAd0lGY4RlGqjjjMBak0262oqmwIIOvQ=="
       },
       "TUnit.Core": {
         "type": "Transitive",
-        "resolved": "1.92.1",
-        "contentHash": "KeglDWQ2nhkEgf3mmdKOlJw/nzsN+RPJgy2twphV+u45PPHhlC0kBUiri50bFBIUuMfDfPN/UQJx9YlwfJ3ClQ=="
+        "resolved": "1.93.0",
+        "contentHash": "BDVpDaHSSdR9TDGkmjitkdxlBrhue/ycAbfB0mTDhZ0jIWPtoh10JG308A8J3LDenY2voAASPre/q50/Oq4W/w=="
       },
       "TUnit.Engine": {
         "type": "Transitive",
-        "resolved": "1.92.1",
-        "contentHash": "jGwC3ND4O7BSg53XkAYxOrC09THiJGzRAV7N6Dr3zrbfU/5EpqPPEfiGY4AkV4jK7VY6ESABWISvzKWpr8bkig==",
+        "resolved": "1.93.0",
+        "contentHash": "u3AQT4iuoTBW4Cv6ajzEdKz4ijwTDkD59xz/D8pb6o7JGXeZ0Xztx7l9vT/X2yF+nFYvPX2sDH3lo6lFjbIeRw==",
         "dependencies": {
           "Microsoft.Testing.Extensions.TrxReport.Abstractions": "2.5.3",
           "Microsoft.Testing.Platform": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3",
-          "TUnit.Core": "1.92.1"
+          "TUnit.Core": "1.93.0"
         }
       },
       "albuskavaliro.traceableldapclient": {
