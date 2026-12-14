@@ -1,0 +1,30 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "packageRules": [
+    {
+      "groupName": "dotnet",
+      "matchPackageNames": ["Microsoft.*", "System.*"]
+    },
+    {
+      "groupName": "OpenTelemetry",
+      "matchPackageNames": ["OpenTelemetry.*"]
+    },
+    {
+      "groupName": "TUnit",
+      "matchPackageNames": ["TUnit*"]
+    },
+    {
+      "groupName": "Testcontainers",
+      "matchPackageNames": ["Testcontainers*"]
+    },
+    {
+      "groupName": "github-actions",
+      "matchManagers": ["github-actions"]
+    },
+    {
+      "groupName": "npm",
+      "matchManagers": ["npm"]
+    }
+  ]
+}
